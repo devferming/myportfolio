@@ -1,46 +1,54 @@
 <!doctype html>
-<html lang='en'>
-
+<html lang="es" data-theme="dark">
 <head>
-  <meta charset='UTF-8' />
-  <meta name='viewport' content='width=device-width, initial-scale=1.0' />
-  <link rel='icon' type='image/svg+xml' href='/vite.svg' />
-  <title>Fermín Gutiérrez</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fermín Gutiérrez | Lead Developer · Full Stack · UI/UX</title>
+  <meta name="description" content="Fermín Gutiérrez, Lead Developer full stack en Colombia. Transformo procesos complejos en plataformas, automatizaciones y software empresarial: arquitectura, desarrollo y UI/UX, de la idea a producción." />
+  <meta name="author" content="Fermín Gutiérrez" />
+  <meta name="theme-color" content="#1a1a1a" />
+  <link rel="canonical" href="https://gferminportfolio.netlify.app/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-  <meta name='author' content='Fermín Gutiérrez'>
-  <meta name='description'
-    content='Soy un Desarrollador Full Stack especializado en la creación de interfaces web con React y el desarrollo de API con Node.js, Mi enfoque no solo se centra en habilidades técnicas, sino también en habilidades blandas destacadas, como una comunicación activa y una receptividad excepcional a los feedbacks. Además, poseo habilidades sólidas en programación, documentación y gestión de proyectos, utilizando herramientas colaborativas como Slack y Notion'>
-  <meta name='keywords'
-    content='Full Stack Developer, Desarrollador Full Stack, React, Node.js, Express, SQL, Postgres, Programador con Experiencia, Habilidades Blandas, Comunicación Activa, Receptividad a Feedbacks, Gestión de Proyectos, Documentación, Slack, Notion'>
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CO" />
+  <meta property="og:site_name" content="Fermín Gutiérrez" />
+  <meta property="og:title" content="Fermín Gutiérrez | Construyo software que no duerme" />
+  <meta property="og:description" content="Lead Developer, Full Stack y UI/UX. Plataformas de remesas, exámenes para colegios, bots de trading y paneles administrables." />
+  <meta property="og:url" content="https://gferminportfolio.netlify.app/" />
+  <meta property="og:image" content="https://gferminportfolio.netlify.app/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
 
-  <!-- Open Graph Protocol (OGP)-->
-  <meta property='og:type' content='website' />
-  <meta property='og:title' content='Fermín Gutiérrez' />
-  <meta property='og:description'
-    content='Soy un Desarrollador Full Stack especializado en la creación de interfaces web con React y el desarrollo de API con Node.js, Mi enfoque no solo se centra en habilidades técnicas, sino también en habilidades blandas destacadas, como una comunicación activa y una receptividad excepcional a los feedbacks. Además, poseo habilidades sólidas en programación, documentación y gestión de proyectos, utilizando herramientas colaborativas como Slack y Notion' />
-  <meta property='og:url' content='URL_DE_TU_PORTAFOLIO' />
-  <meta property='og:image' content='URL_DE_LA_IMAGEN' />
+  <link rel="preload" as="image" href="/img/hero-dark.webp" type="image/webp" />
 
-  <!-- Font-family -->
-  <link rel='preconnect' href='https://fonts.googleapis.com'>
-  <link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>
-  <link href='https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap'
-    rel='stylesheet'>
+  <script>
+    /* Theme and language before first paint, to avoid a flash */
+    try {
+      var t = localStorage.getItem('fg-theme');
+      if (t !== 'light' && t !== 'dark') t = 'dark';
+      document.documentElement.dataset.theme = t;
+      var l = localStorage.getItem('fg-lang');
+      if (l === 'en' || l === 'es') document.documentElement.lang = l;
+    } catch (e) {}
+  </script>
 
-  <!-- icons -->
-  <link href='https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined' rel='stylesheet' />
-  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-
-  <!-- support properties and tags -->
-  <script src='https://flackr.github.io/scroll-timeline/dist/scroll-timeline.js'></script>
-  <script src='https://flackr.github.io/scroll-timeline/dist/scroll-timeline.js'></script>
-
-
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Fermín Gutiérrez",
+    "jobTitle": "Lead Developer",
+    "url": "https://gferminportfolio.netlify.app/",
+    "address": { "@type": "PostalAddress", "addressCountry": "CO" },
+    "sameAs": ["https://github.com/devferming"],
+    "knowsAbout": ["Laravel", "React", "Next.js", "Flutter", "PostgreSQL", "Python", "UI/UX", "Software architecture"]
+  }
+  </script>
 </head>
-
 <body>
-  <div id='root'></div>
-  <script type='module' src='/src/main.jsx'></script>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
 </body>
-
 </html>
