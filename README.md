@@ -60,6 +60,5 @@ para que `/caso/zoomcash` funcione al recargar, y la caché de recursos.
 
 ## Pendientes antes de publicar
 
-- Cifras reales de ZoomCash (`case.results`).
 - Capturas de Simulacros Saber, GridBot y la app Flutter.
 - Confirmar permiso para nombrar a cada cliente.

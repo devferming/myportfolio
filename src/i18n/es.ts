@@ -306,8 +306,8 @@ const es = {
     },
     /** Completa `value` con la cifra real; mientras esté vacío se muestra como pendiente. */
     results: [
-      { value: '', label: 'Remesas procesadas' },
-      { value: '', label: 'Revendedores activos' },
+      { value: '3.900+', label: 'remesas procesadas en 2026' },
+      { value: '11', label: 'revendedores activos' },
       { value: '0', label: 'hojas de Excel para publicar tasas' },
     ],
     pending: 'Pendiente: cifra real',

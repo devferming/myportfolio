@@ -282,8 +282,8 @@ const en: Content = {
       ],
     },
     results: [
-      { value: '', label: 'Remittances processed' },
-      { value: '', label: 'Active resellers' },
+      { value: '3,900+', label: 'remittances processed in 2026' },
+      { value: '11', label: 'active resellers' },
       { value: '0', label: 'spreadsheets needed to publish rates' },
     ],
     pending: 'Pending: real figure',
