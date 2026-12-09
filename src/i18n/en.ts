@@ -129,7 +129,7 @@ const en: Content = {
       { c: 'plat', cat: 'Tool', name: 'Flyer generator', tag: 'Daily marketing tool', what: "Turns the day's exchange rate into a 1080 × 1920 flyer ready for stories.", tags: ['React', 'html-to-image'], year: '2026' },
       { c: 'web', cat: 'Website', name: 'LetOne', tag: 'Bilingual web studio site', what: 'Bilingual web studio site with Lottie and Motion animations and a protected contact form.', tags: ['React', 'Redux', 'i18next'], year: '2025' },
       { c: 'web', cat: 'Catalogue', name: 'AlumiWork', tag: 'Product catalogue with buying guide', what: 'Catalogue of aluminium windows and doors that guides the customer all the way to purchase.', tags: ['React'], year: '2025' },
-      { c: 'edu', cat: 'School system', name: 'SISCPI', tag: 'School management system', what: 'Enrolment, grades and ICFES practice exams for Centro Pedagógico La Inmaculada.', tags: ['PHP', 'MySQL'], year: '2024' },
+      { c: 'edu', cat: 'School system', name: 'SISCPI', tag: 'School management system', what: 'Enrolment, grades and ICFES practice exams for Centro Pedagógico La Inmaculada.', tags: ['PHP', 'MySQL'], year: '2018' },
     ],
   },
   process: {
@@ -164,9 +164,10 @@ const en: Content = {
     p1: "I'm a Lead Developer and full stack developer. I started with PHP; in 2023 I moved to React, Node and PostgreSQL, and later to Flutter and Python. I combine software architecture, backend, frontend, automation and UI/UX design to build products that answer real business needs.",
     p2: 'My work starts before the code: I analyse the process, define the solution, design the experience, build the architecture and take the product to production. I care about business platforms, financial systems, education and tools that create measurable value.',
     timeline: [
-      { year: '2011', text: 'First PHP development and technology solutions.' },
-      { year: '2023', text: 'Full stack upgrade: React, Node and PostgreSQL.' },
-      { year: '2024', text: 'First systems for schools: SISCPI and ICFES practice exams.' },
+      { year: '2008', text: 'Systems analyst at INFRAMIR (Venezuela): networks, support and internal PHP systems.' },
+      { year: '2018', text: 'Full stack developer at Centro Pedagógico La Inmaculada: the school system from scratch.' },
+      { year: '2023', text: 'Full stack upgrade at ACADEMLO: React, Node and PostgreSQL.' },
+      { year: '2024', text: 'Top student of the React module at ACADEMLO.' },
       { year: '2025', text: 'Websites and catalogues for brands: LetOne and AlumiWork.' },
       { year: '2026', text: 'ZoomCash, GridBot, Rifeiker and the Saber platform.' },
     ],

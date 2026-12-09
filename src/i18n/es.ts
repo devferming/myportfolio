@@ -152,7 +152,7 @@ const es = {
       { c: 'plat', cat: 'Herramienta', name: 'Generador de flyers', tag: 'Herramienta de marketing diario', what: 'Convierte la tasa del día en un flyer de 1080 × 1920 listo para historias.', tags: ['React', 'html-to-image'], year: '2026' },
       { c: 'web', cat: 'Sitio', name: 'LetOne', tag: 'Sitio bilingüe de estudio web', what: 'Sitio de estudio web bilingüe con animaciones Lottie, Motion y formulario protegido.', tags: ['React', 'Redux', 'i18next'], year: '2025' },
       { c: 'web', cat: 'Catálogo', name: 'AlumiWork', tag: 'Catálogo de productos con guía de compra', what: 'Catálogo de ventanas y puertas de aluminio que acompaña al cliente hasta la compra.', tags: ['React'], year: '2025' },
-      { c: 'edu', cat: 'Sistema escolar', name: 'SISCPI', tag: 'Sistema de gestión escolar', what: 'Matrícula, notas y simulacros ICFES para el Centro Pedagógico La Inmaculada.', tags: ['PHP', 'MySQL'], year: '2024' },
+      { c: 'edu', cat: 'Sistema escolar', name: 'SISCPI', tag: 'Sistema de gestión escolar', what: 'Matrícula, notas y simulacros ICFES para el Centro Pedagógico La Inmaculada.', tags: ['PHP', 'MySQL'], year: '2018' },
     ],
   },
   process: {
@@ -187,9 +187,10 @@ const es = {
     p1: 'Soy Lead Developer y desarrollador full stack. Empecé con PHP; en 2023 di el salto a React, Node y PostgreSQL, y después a Flutter y Python. Combino arquitectura de software, backend, frontend, automatización y diseño UI/UX para construir productos que responden a necesidades reales de negocio.',
     p2: 'Mi trabajo empieza antes del código: analizo el proceso, defino la solución, diseño la experiencia, construyo la arquitectura y llevo el producto hasta producción. Me interesan las plataformas empresariales, los sistemas financieros, las soluciones educativas y las herramientas que generan valor medible.',
     timeline: [
-      { year: '2011', text: 'Primeros desarrollos en PHP y soluciones tecnológicas.' },
-      { year: '2023', text: 'Actualización full stack: React, Node y PostgreSQL.' },
-      { year: '2024', text: 'Primeros sistemas para colegios: SISCPI y simulacros ICFES.' },
+      { year: '2008', text: 'Analista de sistemas en INFRAMIR (Venezuela): redes, soporte y sistemas internos en PHP.' },
+      { year: '2018', text: 'Desarrollador full stack del Centro Pedagógico La Inmaculada: el sistema escolar desde cero.' },
+      { year: '2023', text: 'Actualización full stack en ACADEMLO: React, Node y PostgreSQL.' },
+      { year: '2024', text: 'Alumno más destacado del módulo React en ACADEMLO.' },
       { year: '2025', text: 'Sitios y catálogos para marcas: LetOne y AlumiWork.' },
       { year: '2026', text: 'ZoomCash, GridBot, Rifeiker y la plataforma Saber.' },
     ],

@@ -28,7 +28,7 @@ npm run preview   # sirve dist/ para probar el resultado final
 | Logos de tecnologías | `src/data/logos.ts` (simple-icons, CC0) |
 | Colores del tema | variables al inicio de `src/styles/global.css` |
 | Fotos y capturas | `public/img/` |
-| CV | `public/CV_ES.pdf`, `public/CV_EN.pdf` |
+| CV | `public/CV_ES.pdf`, `public/CV_EN.pdf` (una página A4, texto seleccionable) |
 
 Las fotos cambian con el tema: `hero-dark.webp` y `about-dark.webp` se ven en modo oscuro,
 `hero-light.webp` y `about-light.webp` en modo claro.
@@ -60,8 +60,6 @@ para que `/caso/zoomcash` funcione al recargar, y la caché de recursos.
 
 ## Pendientes antes de publicar
 
-- Correo, WhatsApp y LinkedIn en `src/data/site.ts`.
 - Cifras reales de ZoomCash (`case.results`).
 - Capturas de Simulacros Saber, GridBot y la app Flutter.
 - Confirmar permiso para nombrar a cada cliente.
-- Confirmar el año de inicio de la cronología (2011).

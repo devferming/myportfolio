@@ -4,9 +4,9 @@
  */
 export const SITE = {
   url: 'https://gferminportfolio.netlify.app',
-  email: '', // ej. 'hola@tudominio.com'
-  whatsapp: '', // solo números con código de país, ej. '573001234567'
-  linkedin: '', // URL completa del perfil
+  email: 'devferming@gmail.com',
+  whatsapp: '573145872733', // solo números, con código de país
+  linkedin: 'https://www.linkedin.com/in/devferming',
   github: 'https://github.com/devferming',
   cv: { es: '/CV_ES.pdf', en: '/CV_EN.pdf' },
 }
