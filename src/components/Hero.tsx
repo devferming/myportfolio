@@ -64,7 +64,7 @@ export default function Hero() {
           src={theme === 'dark' ? '/img/hero-dark.webp' : '/img/hero-light.webp'}
           alt=""
           width={1100}
-          height={1158}
+          height={1151}
           fetchPriority="high"
         />
       </div>
