@@ -5,6 +5,24 @@ const en: Content = {
     title: 'Fermín Gutiérrez | Lead Developer · Full Stack · UI/UX',
     description:
       'Full stack Lead Developer based in Colombia. I turn complex processes into platforms, automations and business software.',
+    pages: {
+      home: {
+        title: 'Fermín Gutiérrez | Lead Developer · Full Stack · UI/UX',
+        description:
+          'Fermín Gutiérrez, full stack Lead Developer based in Colombia. I turn complex processes into platforms, automations and business software: architecture, development and UI/UX, from idea to production.',
+        ogTitle: 'Fermín Gutiérrez | I build software that never sleeps',
+        ogDescription:
+          'Lead Developer, Full Stack and UI/UX. Remittance platforms, school exam systems, trading bots and admin panels.',
+      },
+      zoomcash: {
+        title: 'ZoomCash: Colombia–Venezuela remittance platform | Case study · Fermín Gutiérrez',
+        description:
+          'How I built ZoomCash: a double-entry accounting API in Laravel, a Flutter app for resellers and automatic rates from Binance P2P. A fintech case study.',
+        ogTitle: 'ZoomCash: from Excel to a remittance platform',
+        ogDescription:
+          'Double-entry ledger, states with per-step permissions and 16 rate routes published on their own every morning. A case study by Fermín Gutiérrez.',
+      },
+    },
   },
   nav: {
     services: 'Services',
