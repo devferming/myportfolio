@@ -294,6 +294,32 @@ const es = {
         { t: 'Conciliación', d: 'Liquidaciones con revendedores asignadas remesa por remesa, y comisiones con su propio ciclo de canje.' },
       ],
     },
+    /**
+     * Seguridad: resumen de las auditorías de la API (zoomcash-api, roadmaps Fase 4.6 a 4.10).
+     * Sin nombres de archivos, claves ni rutas internas.
+     */
+    security: {
+      t1: 'Seguridad',
+      t2: 'auditada',
+      desc: 'Antes de mover dinero real, la API pasó por seis rondas de auditoría de seguridad externa. Cada hallazgo se verificó línea por línea contra el código: los falsos positivos se descartaron y los reales se corrigieron uno a uno, cada uno en su propia rama y con su propia prueba.',
+      stats: [
+        { v: '6', l: 'rondas de auditoría externa' },
+        { v: '13', l: 'rutas de dinero con idempotencia y límite propio' },
+        // [CONFIRMAR] Conteo estático de métodos de prueba en el repo de la API (1.122).
+        // La última corrida documentada (cierre de Fase 4.10) dio 894 pruebas y 2.457 aserciones.
+        { v: '1.100+', l: 'pruebas automatizadas' },
+      ],
+      items: [
+        { t: 'Nada ajeno (IDOR)', d: 'Un revendedor solo opera sobre los clientes que él mismo registró. La pertenencia se valida en la política de autorización antes que cualquier otro permiso, y también en el servicio.' },
+        { t: 'Límites por capas', d: 'Un techo general de 120 peticiones por minuto, otro de 30 para todo lo que mueve dinero, y límites propios por IP y por correo en el login y en la recuperación y el cambio de contraseña.' },
+        { t: 'Idempotencia real', d: 'Cada operación de dinero exige una clave de idempotencia. Repetir la petición devuelve la primera respuesta, y dos copias en paralelo chocan contra un índice único en la base de datos, sin ventana de carrera.' },
+        { t: 'Cifrado con blind index', d: 'Documentos, teléfonos, correos y cuentas bancarias se cifran en reposo. Para detectar clientes duplicados sin descifrar nada, el documento se normaliza y se guarda como HMAC-SHA256 con una clave dedicada.' },
+        { t: 'Errores que no filtran', d: 'Los rechazos de negocio responden con un código claro y no se registran como fallas. Cualquier error no previsto devuelve un 500 genérico, sin detalles internos.' },
+        { t: 'Logs sin secretos', d: 'Las contraseñas nunca llegan a las trazas de error, y la bitácora de auditoría redacta los datos personales y no se puede modificar.' },
+      ],
+      testsT: 'Probado, no supuesto',
+      testsD: 'Cada corrección entra con su prueba y la suite completa queda en verde después de cada paso. Hay pruebas de permisos por rol, de idempotencia, de bloqueos de fila en los flujos de aprobación y de que la bitácora de auditoría es inmutable.',
+    },
     morning: {
       t1: '08:00',
       t2: 'cada mañana',
@@ -311,7 +337,8 @@ const es = {
       { value: '0', label: 'hojas de Excel para publicar tasas' },
     ],
     pending: 'Pendiente: cifra real',
-    next: 'Siguiente caso',
+    /** No hay página de caso de Saber todavía: el enlace lleva a su tarjeta en la portada. */
+    next: 'Siguiente proyecto',
     nextT1: 'Simulacros',
     nextT2: 'Saber',
   },

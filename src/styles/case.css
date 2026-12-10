@@ -376,6 +376,56 @@
   font-size: 15px;
 }
 
+/* security */
+.case__p--wide {
+  max-width: 40em;
+}
+.controls--3 {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+.sec__stats {
+  margin: 56px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 32px;
+}
+.sec__stats dt {
+  font-size: 88px;
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+  -webkit-text-stroke-width: 1.5px;
+}
+.sec__stats dd {
+  margin: 12px 0 0;
+  font-weight: 600;
+  max-width: 16em;
+}
+.sec__tests {
+  margin-top: 40px;
+  border-top: 1px solid var(--line);
+  padding-top: 32px;
+  display: grid;
+  grid-template-columns: minmax(200px, 1fr) 2fr;
+  gap: 24px;
+}
+.sec__tests h3 {
+  font-size: 28px;
+  font-weight: 900;
+}
+.sec__tests p {
+  font-size: 17px;
+  max-width: 40em;
+}
+@media (max-width: 860px) {
+  .sec__stats dt {
+    font-size: 64px;
+  }
+  .sec__tests {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* 08:00 */
 .morning {
   list-style: none;
