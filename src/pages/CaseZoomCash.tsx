@@ -159,6 +159,34 @@ export default function CaseZoomCash() {
         </ul>
       </section>
 
+      {/* ------------------------------------------------ security */}
+      <section className="w case__section">
+        <h2 className="h-lg">
+          <span className="thin">{c.security.t1}</span> <span className="black">{c.security.t2}</span>
+        </h2>
+        <p className="muted case__p case__p--wide">{c.security.desc}</p>
+        <dl className="sec__stats">
+          {c.security.stats.map((s) => (
+            <div key={s.l}>
+              <dt className="out">{s.v}</dt>
+              <dd>{s.l}</dd>
+            </div>
+          ))}
+        </dl>
+        <ul className="controls controls--3">
+          {c.security.items.map((x) => (
+            <li key={x.t} className="panel">
+              <h3>{x.t}</h3>
+              <p className="muted">{x.d}</p>
+            </li>
+          ))}
+        </ul>
+        <div className="sec__tests">
+          <h3>{c.security.testsT}</h3>
+          <p className="muted">{c.security.testsD}</p>
+        </div>
+      </section>
+
       {/* ------------------------------------------------ 08:00 */}
       <section className="w case__section">
         <h2 className="h-lg">
@@ -197,7 +225,7 @@ export default function CaseZoomCash() {
 
       {/* ------------------------------------------------ next */}
       <section className="w case__section case__next">
-        <Link to={{ pathname: '/', hash: '#trabajo' }}>
+        <Link to={{ pathname: '/', hash: '#saber' }}>
           <span className="muted">{c.next}</span>
           <span className="case__nextTitle">
             <span className="black">{c.nextT1}</span> <span className="thin">{c.nextT2}</span>

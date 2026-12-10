@@ -62,7 +62,7 @@ export default function Featured() {
         </article>
 
         {/* ------------------------------------------------ Saber */}
-        <article className="feat feat--invert" style={{ top: 124 }}>
+        <article id="saber" className="feat feat--invert" style={{ top: 124 }}>
           <div className="feat__art feat__art--sheet" aria-hidden="true">
             <div className="sheet">
               <p className="sheet__title">{w.saber.sheet}</p>
