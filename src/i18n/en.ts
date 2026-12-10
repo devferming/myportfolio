@@ -203,7 +203,7 @@ const en: Content = {
     sending: 'Sending…',
     sent: "Message sent. I'll reply within 24 hours.",
     error: "The message couldn't be sent. Check your connection and try again, or message me on WhatsApp.",
-    copy: '© 2027 Fermín Gutiérrez',
+    copy: '© 2027 Fermín Gutiérrez · gfermindev',
     place: 'Colombia',
   },
   case: {
