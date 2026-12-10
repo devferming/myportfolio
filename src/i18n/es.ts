@@ -188,7 +188,7 @@ const es = {
     p2: 'Mi trabajo empieza antes del código: analizo el proceso, defino la solución, diseño la experiencia, construyo la arquitectura y llevo el producto hasta producción. Me interesan las plataformas empresariales, los sistemas financieros, las soluciones educativas y las herramientas que generan valor medible.',
     timeline: [
       { year: '2008', text: 'Analista de sistemas en INFRAMIR (Venezuela): redes, soporte y sistemas internos en PHP.' },
-      { year: '2018', text: 'Desarrollador full stack del Centro Pedagógico La Inmaculada: el sistema escolar desde cero.' },
+      { year: '2018', text: 'Desarrollador y único responsable de TI del Centro Pedagógico La Inmaculada: sistema escolar, red, equipos, soporte y CCTV.' },
       { year: '2023', text: 'Actualización full stack en ACADEMLO: React, Node y PostgreSQL.' },
       { year: '2024', text: 'Alumno más destacado del módulo React en ACADEMLO.' },
       { year: '2025', text: 'Sitios y catálogos para marcas: LetOne y AlumiWork.' },

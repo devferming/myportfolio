@@ -165,7 +165,7 @@ const en: Content = {
     p2: 'My work starts before the code: I analyse the process, define the solution, design the experience, build the architecture and take the product to production. I care about business platforms, financial systems, education and tools that create measurable value.',
     timeline: [
       { year: '2008', text: 'Systems analyst at INFRAMIR (Venezuela): networks, support and internal PHP systems.' },
-      { year: '2018', text: 'Full stack developer at Centro Pedagógico La Inmaculada: the school system from scratch.' },
+      { year: '2018', text: 'Developer and sole IT person at Centro Pedagógico La Inmaculada: school system, network, computers, support and CCTV.' },
       { year: '2023', text: 'Full stack upgrade at ACADEMLO: React, Node and PostgreSQL.' },
       { year: '2024', text: 'Top student of the React module at ACADEMLO.' },
       { year: '2025', text: 'Websites and catalogues for brands: LetOne and AlumiWork.' },
