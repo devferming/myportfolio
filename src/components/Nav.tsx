@@ -1,10 +1,12 @@
 import { useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { usePrefs } from '../context/Prefs'
+import { alternatePath, PATHS } from '../routes'
 import './nav.css'
 
 export default function Nav() {
-  const { t, theme, toggleTheme, toggleLang } = usePrefs()
+  const { t, theme, lang, toggleTheme } = usePrefs()
+  const home = PATHS.home[lang]
   const [open, setOpen] = useState(false)
   const { pathname, hash } = useLocation()
 
@@ -26,11 +28,11 @@ export default function Nav() {
   return (
     <header className="nav-wrap">
       <nav className="nav panel" aria-label={t.nav.home}>
-        <Link to="/" className="nav__mono" aria-label={t.nav.home}>
+        <Link to={home} className="nav__mono" aria-label={t.nav.home}>
           FG
         </Link>
         {links.map((l) => (
-          <Link key={l.id} to={{ pathname: '/', hash: `#${l.id}` }} className="nav__link">
+          <Link key={l.id} to={{ pathname: home, hash: `#${l.id}` }} className="nav__link">
             {l.label}
           </Link>
         ))}
@@ -46,10 +48,10 @@ export default function Nav() {
             </svg>
           )}
         </button>
-        <button className="nav__lang" onClick={toggleLang} aria-label={t.nav.langLabel}>
+        <Link to={{ pathname: alternatePath(pathname), hash }} className="nav__lang" hrefLang={lang === 'es' ? 'en' : 'es'} aria-label={t.nav.langLabel}>
           {t.nav.lang}
-        </button>
-        <Link to={{ pathname: '/', hash: '#contacto' }} className="nav__cta">
+        </Link>
+        <Link to={{ pathname: home, hash: '#contacto' }} className="nav__cta">
           {t.nav.talk}
         </Link>
         <button className="nav__menu" onClick={() => setOpen((v) => !v)} aria-expanded={open} aria-controls="mobile-menu" aria-label={open ? t.nav.close : t.nav.menu}>
@@ -61,11 +63,11 @@ export default function Nav() {
       {open && (
         <div id="mobile-menu" className="nav-sheet panel">
           {links.map((l) => (
-            <Link key={l.id} to={{ pathname: '/', hash: `#${l.id}` }}>
+            <Link key={l.id} to={{ pathname: home, hash: `#${l.id}` }}>
               {l.label}
             </Link>
           ))}
-          <Link to={{ pathname: '/', hash: '#contacto' }} className="btn btn--solid">
+          <Link to={{ pathname: home, hash: '#contacto' }} className="btn btn--solid">
             {t.nav.talk}
           </Link>
         </div>

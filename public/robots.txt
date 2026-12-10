@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gferminportfolio.netlify.app/sitemap.xml

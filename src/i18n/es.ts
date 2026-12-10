@@ -7,6 +7,25 @@ const es = {
     title: 'Fermín Gutiérrez | Lead Developer · Full Stack · UI/UX',
     description:
       'Lead Developer full stack en Colombia. Transformo procesos complejos en plataformas, automatizaciones y software empresarial.',
+    /** <title>, descripción y Open Graph de cada página (ver src/routes.ts). */
+    pages: {
+      home: {
+        title: 'Fermín Gutiérrez | Lead Developer · Full Stack · UI/UX',
+        description:
+          'Fermín Gutiérrez, Lead Developer full stack en Colombia. Transformo procesos complejos en plataformas, automatizaciones y software empresarial: arquitectura, desarrollo y UI/UX, de la idea a producción.',
+        ogTitle: 'Fermín Gutiérrez | Construyo software que no duerme',
+        ogDescription:
+          'Lead Developer, Full Stack y UI/UX. Plataformas de remesas, exámenes para colegios, bots de trading y paneles administrables.',
+      },
+      zoomcash: {
+        title: 'ZoomCash: plataforma de remesas Colombia–Venezuela | Caso de estudio · Fermín Gutiérrez',
+        description:
+          'Cómo construí ZoomCash: API contable en Laravel con partida doble, app Flutter para revendedores y tasas automáticas desde Binance P2P. Caso de estudio fintech.',
+        ogTitle: 'ZoomCash: de Excel a una plataforma de remesas',
+        ogDescription:
+          'Ledger de partida doble, estados con permisos por paso y 16 rutas de tasas publicadas solas cada mañana. Caso de estudio de Fermín Gutiérrez.',
+      },
+    },
   },
   nav: {
     services: 'Servicios',

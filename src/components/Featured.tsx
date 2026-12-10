@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { usePrefs } from '../context/Prefs'
+import { PATHS } from '../routes'
 
 const MARKS: Record<number, number> = { 1: 1, 2: 3, 3: 0, 4: 2, 5: 2, 6: 1, 7: 3, 8: 0, 9: 1, 10: 2 }
 const LEVELS = [3450, 3390, 3330, 3270, 3210, 3150, 3090, 3030, 2970]
@@ -44,7 +45,7 @@ export default function Featured() {
               ))}
             </ul>
             <div className="feat__foot">
-              <Link to="/caso/zoomcash" className="btn btn--solid">
+              <Link to={PATHS.zoomcash[lang]} className="btn btn--solid">
                 {w.zoomcash.cta}
               </Link>
               <span className="feat__stack">{w.zoomcash.stack}</span>

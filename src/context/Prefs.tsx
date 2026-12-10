@@ -1,59 +1,55 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
-import es, { type Content } from '../i18n/es'
-import en from '../i18n/en'
+import { useLocation } from 'react-router-dom'
+import type { Content } from '../i18n/es'
+import { CONTENT, langOf, type Lang } from '../routes'
 
 export type Theme = 'dark' | 'light'
-export type Lang = 'es' | 'en'
+export type { Lang }
 
 type Prefs = {
   theme: Theme
   lang: Lang
   t: Content
   toggleTheme: () => void
-  toggleLang: () => void
 }
 
 const PrefsContext = createContext<Prefs | null>(null)
 
-const read = <T extends string>(key: string, allowed: readonly T[], fallback: T): T => {
-  try {
-    const v = localStorage.getItem(key) as T | null
-    return v && allowed.includes(v) ? v : fallback
-  } catch {
-    return fallback
-  }
-}
+/** The theme the inline script in index.html already applied before first paint. */
+const appliedTheme = (): Theme =>
+  typeof document !== 'undefined' && document.documentElement.dataset.theme === 'light' ? 'light' : 'dark'
 
-const save = (key: string, value: string) => {
-  try {
-    localStorage.setItem(key, value)
-  } catch {
-    /* private mode: preference lasts for this visit only */
-  }
-}
-
+/**
+ * The language comes from the URL (/en/... is English), so every page has one
+ * crawlable address per language. The theme is a local preference.
+ */
 export function PrefsProvider({ children }: { children: ReactNode }) {
-  const [theme, setTheme] = useState<Theme>(() => read('fg-theme', ['dark', 'light'] as const, 'dark'))
-  const [lang, setLang] = useState<Lang>(() => read('fg-lang', ['es', 'en'] as const, 'es'))
-
-  useEffect(() => {
-    document.documentElement.dataset.theme = theme
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#1a1a1a' : '#ffffff')
-    save('fg-theme', theme)
-  }, [theme])
+  const lang = langOf(useLocation().pathname)
+  // The prerendered HTML is built in dark mode: start there so hydration matches,
+  // then switch to the theme the visitor chose (the page colours are already right
+  // from the inline script; only theme-dependent images and icons change).
+  const [theme, setTheme] = useState<Theme>('dark')
+  useEffect(() => setTheme(appliedTheme()), [])
 
   useEffect(() => {
     document.documentElement.lang = lang
-    save('fg-lang', lang)
   }, [lang])
 
-  const toggleTheme = useCallback(() => setTheme((v) => (v === 'dark' ? 'light' : 'dark')), [])
-  const toggleLang = useCallback(() => setLang((v) => (v === 'es' ? 'en' : 'es')), [])
+  const toggleTheme = useCallback(() => {
+    setTheme((v) => {
+      const next: Theme = v === 'dark' ? 'light' : 'dark'
+      document.documentElement.dataset.theme = next
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', next === 'dark' ? '#1a1a1a' : '#ffffff')
+      try {
+        localStorage.setItem('fg-theme', next)
+      } catch {
+        /* private mode: preference lasts for this visit only */
+      }
+      return next
+    })
+  }, [])
 
-  const value = useMemo(
-    () => ({ theme, lang, t: lang === 'es' ? es : en, toggleTheme, toggleLang }),
-    [theme, lang, toggleTheme, toggleLang],
-  )
+  const value = useMemo(() => ({ theme, lang, t: CONTENT[lang], toggleTheme }), [theme, lang, toggleTheme])
   return <PrefsContext.Provider value={value}>{children}</PrefsContext.Provider>
 }
 

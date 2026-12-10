@@ -37,8 +37,10 @@ Las fotos cambian con el tema: `hero-dark.webp` y `about-dark.webp` se ven en mo
 
 ```
 src/
-  App.tsx              rutas: /  y  /caso/zoomcash
-  context/Prefs.tsx    tema e idioma (se guardan en el navegador)
+  routes.ts            rutas por idioma, URL del sitio y metadatos (<head>) de cada página
+  App.tsx              rutas: /, /caso/zoomcash, /en y /en/case/zoomcash
+  entry-server.tsx     render en build para el prerenderizado
+  context/Prefs.tsx    tema (se guarda en el navegador) e idioma (sale de la URL)
   components/          una sección del inicio por archivo
   pages/               Home y el caso de estudio de ZoomCash
   i18n/                textos ES / EN
@@ -55,8 +57,23 @@ así que la plantilla de EmailJS existente sigue funcionando.
 
 ## Despliegue
 
-`netlify.toml` ya define el build (`npm run build` → `dist`), la redirección de la SPA
-para que `/caso/zoomcash` funcione al recargar, y la caché de recursos.
+`npm run build` revisa tipos, genera `dist/` y luego `scripts/prerender.mjs` escribe un HTML
+completo por página e idioma, con su título, descripción, canonical, `hreflang` y Open Graph,
+más `sitemap.xml` y las páginas 404 en español e inglés. `public/robots.txt` apunta al sitemap.
+
+| URL | Archivo |
+| --- | --- |
+| `/` | `dist/index.html` |
+| `/en` | `dist/en.html` |
+| `/caso/zoomcash` | `dist/caso/zoomcash.html` |
+| `/en/case/zoomcash` | `dist/en/case/zoomcash.html` |
+
+Para agregar una página: su ruta en `PATHS` (`src/routes.ts`), sus textos en `meta.pages`
+de `es.ts` y `en.ts`, y su `<Route>` en `App.tsx`. El prerenderizado y el sitemap la toman solos.
+Si cambia el dominio, se edita `SITE_URL` en `src/routes.ts` y las URLs de `index.html` y `public/robots.txt`.
+
+`netlify.toml` define el build y la caché de recursos. Ya no hay redirección de SPA:
+cualquier otra dirección recibe la 404 con su código 404 real.
 
 ## Pendientes antes de publicar
 
