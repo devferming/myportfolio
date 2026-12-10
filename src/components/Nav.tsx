@@ -26,8 +26,10 @@ export default function Nav() {
   return (
     <header className="nav-wrap">
       <nav className="nav panel" aria-label={t.nav.home}>
-        <Link to="/" className="nav__mono" aria-label={t.nav.home}>
-          FG
+        <Link to="/" className="nav__mono" aria-label={`gfermindev · ${t.nav.home}`}>
+          <span aria-hidden="true">
+            gfermin<span className="nav__mono-dev">dev</span>
+          </span>
         </Link>
         {links.map((l) => (
           <Link key={l.id} to={{ pathname: '/', hash: `#${l.id}` }} className="nav__link">

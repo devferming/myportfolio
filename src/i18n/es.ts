@@ -226,7 +226,7 @@ const es = {
     sending: 'Enviando…',
     sent: 'Mensaje enviado. Te respondo en menos de 24 horas.',
     error: 'No se pudo enviar. Revisa tu conexión e inténtalo de nuevo, o escríbeme por WhatsApp.',
-    copy: '© 2027 Fermín Gutiérrez',
+    copy: '© 2027 Fermín Gutiérrez · gfermindev',
     place: 'Colombia',
   },
   case: {
